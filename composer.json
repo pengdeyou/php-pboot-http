@@ -1,5 +1,5 @@
 {
-    "name": "phpboot/http",
+    "name": "pengdeyou/phpboot-http",
     "description": "PHP 家族的 HTTP 客户端统一抽象：方法/URL/头校验、查询编解码、重试判定、状态映射（对齐家族 HTTP-CLIENT-BEHAVIOR 规范 P01~P20）",
     "type": "library",
     "license": "Apache-2.0",
